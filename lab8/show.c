@@ -3,8 +3,7 @@
 #include <unistd.h>    // fork(), execlp()
 #include <sys/wait.h>  // wait()
 
-int handler(char **argv)
-{
+int handler(char **argv) {
     printf("%s", argv[1]);
     int pid = fork();
 
@@ -17,4 +16,5 @@ int handler(char **argv)
         wait(NULL); //wait(&status) -> WEXITSTATUS(status);
         printf("Child Complete");
     }
+    return 0;
 }
