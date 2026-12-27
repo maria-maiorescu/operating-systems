@@ -30,7 +30,7 @@ void child_ends(int sig) {
 
 // parent: handler for SIGINT (ctrl+C)
 void parent_ends(int sig) {
-    const char message[] = "Parent received SIGINT!\n";
+    const char message[] = "\nParent received SIGINT!\n";
 
     write(STDOUT_FILENO, message, sizeof(message) - 1);
 
